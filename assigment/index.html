@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MediCare Hospital - Advanced Healthcare Services</title>
+    <meta name="description" content="MediCare Hospital offers world-class healthcare services with expert doctors, modern facilities, and patient-centered care.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav id="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <div class="logo-icon">M</div>
+                    <span class="logo-text">Medi<span class="highlight">Care</span></span>
+                </div>
+                
+                <div class="nav-menu" id="navMenu">
+                    <a href="#home" class="nav-link">Home</a>
+                    <a href="#doctors" class="nav-link">Doctors</a>
+                    <a href="#appointments" class="nav-link">Appointments</a>
+                    <a href="#patients" class="nav-link">Patients</a>
+                    <a href="#services" class="nav-link">Services</a>
+                    <a href="#contact" class="nav-link">Contact</a>
+                    <button class="btn btn-primary" onclick="scrollToSection('#appointments')">Book Appointment</button>
+                </div>
+                
+                <button class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h1 class="hero-title">
+                Your Health is Our
+                <span class="highlight-block">Priority</span>
+            </h1>
+            <p class="hero-subtitle">
+                Experience world-class healthcare with our team of expert doctors,
+                state-of-the-art facilities, and patient-centered approach to medical care.
+            </p>
+            <button class="btn btn-primary btn-lg" onclick="scrollToSection('#appointments')">
+                Book Appointment →
+            </button>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="home" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Welcome to <span class="highlight">MediCare Hospital</span></h2>
+                <p>At MediCare Hospital, we combine cutting-edge medical technology with
+                compassionate care to deliver exceptional healthcare services. Our team
+                of highly skilled medical professionals is dedicated to providing
+                personalized treatment plans tailored to each patient's unique needs.</p>
+            </div>
+            
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon">❤️</div>
+                    <h3 class="stat-value">50K+</h3>
+                    <p class="stat-label">Patients Treated</p>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">👥</div>
+                    <h3 class="stat-value">150+</h3>
+                    <p class="stat-label">Expert Doctors</p>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">🏆</div>
+                    <h3 class="stat-value">25+</h3>
+                    <p class="stat-label">Years Experience</p>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">⏰</div>
+                    <h3 class="stat-value">24/7</h3>
+                    <p class="stat-label">Emergency Care</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Doctors Section -->
+    <section id="doctors" class="section section-alt">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Expert <span class="highlight">Doctors</span></h2>
+                <p>Meet our team of highly qualified medical professionals dedicated to
+                providing exceptional care.</p>
+            </div>
+            
+            <div class="doctors-grid">
+                <div class="doctor-card">
+                    <div class="doctor-image">
+                        <img src="ai-generative-portrait-of-confident-male-doctor-in-white-coat-and-stethoscope-standing-with-arms-crossed-and-looking-at-camera-photo.jpg" alt="Dr. Sarah Johnson">
+                        <div class="doctor-rating">⭐ 4.9</div>
+                    </div>
+                    <div class="doctor-info">
+                        <h3>Dr. Sarah Johnson</h3>
+                        <p class="specialty">Cardiologist</p>
+                        <p class="experience">15+ years</p>
+                    </div>
+                </div>
+                
+                <div class="doctor-card">
+                    <div class="doctor-image">
+                        <img src="portrait-of-a-happy-young-doctor-in-his-clinic-royalty-free-image-1661432441.avif" alt="Dr. Michael Chen">
+                        <div class="doctor-rating">⭐ 4.8</div>
+                    </div>
+                    <div class="doctor-info">
+                        <h3>Dr. Michael Chen</h3>
+                        <p class="specialty">Neurologist</p>
+                        <p class="experience">12+ years</p>
+                    </div>
+                </div>
+                
+                <div class="doctor-card">
+                    <div class="doctor-image">
+                        <img src="360_F_313778250_Y0o5can6MA490Nt7G6p03Zfu5fKmWCIv.jpg" alt="Dr. Emily Rodriguez">
+                        <div class="doctor-rating">⭐ 4.9</div>
+                    </div>
+                    <div class="doctor-info">
+                        <h3>Dr. Emily Rodriguez</h3>
+                        <p class="specialty">Orthopedic Surgeon</p>
+                        <p class="experience">18+ years</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Appointments Section -->
+    <section id="appointments" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Book an <span class="highlight">Appointment</span></h2>
+                <p>Schedule your visit with our expert doctors. We're here to help you
+                maintain your health and well-being.</p>
+            </div>
+            
+            <div class="form-container">
+                <div class="form-card">
+                    <h3>📅 Appointment Details</h3>
+                    <form id="appointmentForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Full Name *</label>
+                                <input type="text" id="name" name="name" placeholder="John Doe" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="phone">Phone Number *</label>
+                                <input type="tel" id="phone" name="phone" placeholder="+1 (555) 000-0000" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="date">Preferred Date *</label>
+                                <input type="date" id="date" name="date" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="department">Department *</label>
+                            <select id="department" name="department" required>
+                                <option value="">Select a department</option>
+                                <option value="cardiology">Cardiology</option>
+                                <option value="neurology">Neurology</option>
+                                <option value="orthopedics">Orthopedics</option>
+                                <option value="pediatrics">Pediatrics</option>
+                                <option value="general">General Medicine</option>
+                                <option value="emergency">Emergency</option>
+                            </select>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-full">
+                            ⏰ Book Appointment
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Patients Section -->
+    <section id="patients" class="section section-alt">
+        <div class="container">
+            <div class="section-header">
+                <h2>Patient <span class="highlight">Records</span></h2>
+                <p>View our recent patient records and treatment progress.</p>
+            </div>
+            
+            <div class="table-container">
+                <table class="patients-table">
+                    <thead>
+                        <tr>
+                            <th>Patient ID</th>
+                            <th>Name</th>
+                            <th>Age</th>
+                            <th>Department</th>
+                            <th>Assigned Doctor</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>P001</td>
+                            <td>John Smith</td>
+                            <td>45</td>
+                            <td>Cardiology</td>
+                            <td>Dr. Sarah Johnson</td>
+                            <td><span class="badge badge-active">Active</span></td>
+                        </tr>
+                        <tr>
+                            <td>P002</td>
+                            <td>Emma Wilson</td>
+                            <td>32</td>
+                            <td>Neurology</td>
+                            <td>Dr. Michael Chen</td>
+                            <td><span class="badge badge-recovered">Recovered</span></td>
+                        </tr>
+                        <tr>
+                            <td>P003</td>
+                            <td>Robert Brown</td>
+                            <td>58</td>
+                            <td>Orthopedics</td>
+                            <td>Dr. Emily Rodriguez</td>
+                            <td><span class="badge badge-active">Active</span></td>
+                        </tr>
+                        <tr>
+                            <td>P004</td>
+                            <td>Lisa Anderson</td>
+                            <td>28</td>
+                            <td>General Medicine</td>
+                            <td>Dr. Sarah Johnson</td>
+                            <td><span class="badge badge-active">Active</span></td>
+                        </tr>
+                        <tr>
+                            <td>P005</td>
+                            <td>David Martinez</td>
+                            <td>41</td>
+                            <td>Cardiology</td>
+                            <td>Dr. Sarah Johnson</td>
+                            <td><span class="badge badge-recovered">Recovered</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Medical <span class="highlight">Services</span></h2>
+                <p>We offer a comprehensive range of medical services with cutting-edge
+                technology and compassionate care.</p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">❤️</div>
+                    <h3>Cardiology</h3>
+                    <p>Advanced heart care with state-of-the-art cardiac facilities and expert cardiologists.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">🧠</div>
+                    <h3>Neurology</h3>
+                    <p>Comprehensive neurological care for brain and nervous system disorders.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">🦴</div>
+                    <h3>Orthopedics</h3>
+                    <p>Expert treatment for bone, joint, and musculoskeletal conditions.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">👶</div>
+                    <h3>Pediatrics</h3>
+                    <p>Specialized healthcare for infants, children, and adolescents.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">🩺</div>
+                    <h3>General Medicine</h3>
+                    <p>Primary care and preventive health services for all ages.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">🚑</div>
+                    <h3>Emergency Care</h3>
+                    <p>24/7 emergency medical services with rapid response teams.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section section-alt">
+        <div class="container">
+            <div class="section-header">
+                <h2>Get in <span class="highlight">Touch</span></h2>
+                <p>Have questions? We're here to help. Contact us for any inquiries or support.</p>
+            </div>
+            
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div>
+                            <h4>Address</h4>
+                            <p>123 Medical Plaza, Healthcare District, NY 10001</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">📞</div>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+1 (555) 123-4567</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">✉️</div>
+                        <div>
+                            <h4>Email</h4>
+                            <p>info@medicare.com</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">⏰</div>
+                        <div>
+                            <h4>Working Hours</h4>
+                            <p>24/7 Emergency | Mon-Sat: 8AM-8PM</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form-container">
+                    <div class="form-card">
+                        <h3>Send us a Message</h3>
+                        <form id="contactForm">
+                            <div class="form-group">
+                                <label for="contactName">Your Name *</label>
+                                <input type="text" id="contactName" placeholder="John Doe" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="contactEmail">Your Email *</label>
+                                <input type="email" id="contactEmail" placeholder="john@example.com" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="message">Your Message *</label>
+                                <textarea id="message" rows="5" placeholder="How can we help you?" required></textarea>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <div class="logo-icon">M</div>
+                        <span class="logo-text">Medi<span class="highlight">Care</span></span>
+                    </div>
+                    <p>Providing world-class healthcare services with compassion and excellence since 1998.</p>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#doctors">Doctors</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Our Services</h4>
+                    <ul>
+                        <li>Cardiology</li>
+                        <li>Neurology</li>
+                        <li>Orthopedics</li>
+                        <li>Pediatrics</li>
+                        <li>Emergency Care</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Contact Info</h4>
+                    <ul>
+                        <li>123 Medical Plaza</li>
+                        <li>Healthcare District, NY 10001</li>
+                        <li>Phone: +1 (555) 123-4567</li>
+                        <li>Email: info@medicare.com</li>
+                    </ul>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook">📘</a>
+                        <a href="#" aria-label="Twitter">🐦</a>
+                        <a href="#" aria-label="Instagram">📷</a>
+                        <a href="#" aria-label="LinkedIn">💼</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 MediCare Hospital. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">↑</button>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
